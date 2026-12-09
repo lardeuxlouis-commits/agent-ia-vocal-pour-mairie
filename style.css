@@ -493,4 +493,7 @@ a[data-card][data-seen]::after{content:"Déjà lu";position:absolute;top:14px;ri
 .m-mdlt{color:var(--ink)}
 .m-mdlb{font:inherit;font-size:.86em;font-weight:600;border:1px solid var(--accent);color:var(--accent-deep);background:var(--accent-soft);border-radius:8px;padding:6px 12px;cursor:pointer;min-height:36px;align-self:center}
 .m-mdlb:hover{background:var(--accent);color:var(--on-accent)}
-@media (max-width:560px){.m-mdl{grid-template-columns:minmax(0,1fr)}.m-mdlb{justify-self:start}}
+.m-mdlp{display:block}
+.m-mdlr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:start;margin-top:10px}
+.m-mdll{display:block;font-size:.78em;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent-deep);margin-bottom:2px}
+@media (max-width:560px){.m-mdl,.m-mdlr{grid-template-columns:minmax(0,1fr)}.m-mdlb{justify-self:start}}
